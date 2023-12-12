@@ -1,6 +1,5 @@
 # **JugueTruckBot**
-
-![Sin título](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/397ab6f6-62ef-46d9-b3ac-e94ddf321ba1)
+![imagen](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/656fe022-5802-4756-9344-28a0ae3e48c6)
 
 ***
 Please, feel free to click on any page!
