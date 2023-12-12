@@ -7,37 +7,6 @@ For modeling, we began by using a free software, FreeCAD, as a requirement, star
 
 However, due to time and budget constraints, we opted to undertake the challenge of fabricating the model ourselves. Our aim was to replicate the model as closely as possible, relying on the measurements from the original CAD blueprints as our guide.
 
-![WhatsApp Image 2023-11-30 at 8 54 20 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/900b5da3-053b-4899-98ed-91e09050e0a9)
-
-![WhatsApp Image 2023-11-30 at 8 54 53 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/f61ac6f4-33ad-413c-90e5-ab80bb1c4013)
-
-![WhatsApp Image 2023-11-30 at 8 55 54 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/93d9bdca-b848-410e-a530-f5084ddb2372)
-
-![WhatsApp Image 2023-11-30 at 8 56 27 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/6ba4e8ef-7620-480b-9392-e5cbe46ec21f)
-
-![WhatsApp Image 2023-11-30 at 8 56 51 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/fb20641a-05b1-449f-b304-3584769c1303)
-
-![WhatsApp Image 2023-11-30 at 9 08 14 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/4ccafb09-2b59-4ab9-a21d-7df2bd6861ed)
-
-![WhatsApp Image 2023-11-30 at 9 08 33 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/31dba3a9-0437-4305-8764-f0b7466b3746)
-
-![WhatsApp Image 2023-11-30 at 9 08 53 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/49db860d-0712-45cb-acca-edc892182950)
-
-![WhatsApp Image 2023-11-30 at 10 13 22 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/31717fde-32a7-4ed7-b149-562b92b8baa8)
-
-![WhatsApp Image 2023-11-30 at 10 13 50 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/cca2cb71-159c-47af-a3cc-3d834c05500d)
-
-file:///home/stefsl-pc/Descargas/WhatsApp%20Image%202023-11-30%20at%2010.14.14%20PM.jpeg
-
-![WhatsApp Image 2023-11-30 at 10 14 41 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/fd3b2f33-ea68-416a-b778-1185e019bada)
-
-![WhatsApp Image 2023-11-30 at 10 15 55 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/433f2632-ddf5-4b32-b772-53c614acc1bd)
-
-![WhatsApp Image 2023-11-30 at 10 16 22 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/d29770c2-0d2b-44bb-ad63-f04e12b568ee)
-
-![WhatsApp Image 2023-11-30 at 10 16 49 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/917f084e-39fc-4abc-ac14-07b5a9c3b6b6)
-
-![WhatsApp Image 2023-11-30 at 10 17 19 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/70c63f63-2599-42d3-85d3-7af10918634b)
 
 
 ******
@@ -46,7 +15,9 @@ file:///home/stefsl-pc/Descargas/WhatsApp%20Image%202023-11-30%20at%2010.14.14%2
 ***
 En el proceso de diseño mecánico, creamos planos a escala real de la base y las partes del robot, así como diseños detallados para fabricar las piezas. A medida que progresábamos, identificamos detalles críticos para la elaboración del robot, como la selección de materiales y el tiempo necesario para el corte láser o la impresión 3D.
 
-Para el modelado, empezamos con el requisito de utilizar un software libre, FreeCAD, partiendo desde cero. Aunque ya teníamos experiencia con SolidWorks, cada uno de nosotros realizó prácticas individuales en diseño 3D para crear un prototipo virtual del robot a escala. Cada parte se midió con precisión, considerando la ubicación exacta para ensamblar componentes, motores y otras partes necesarias. Este proceso nos permitió generar un modelo CAD listo para la impresión.
+Para el modelado, empezamos con el requisito de utilizar un software libre, FreeCAD, partiendo desde cero. Aunque ya teníamos experiencia con SolidWorks, cada uno de nosotros realizó p
+![Captura desde 2023-12-12 16-52-18](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/4b1083ca-136a-4dbd-89a1-93761b6e8aa3)
+rácticas individuales en diseño 3D para crear un prototipo virtual del robot a escala. Cada parte se midió con precisión, considerando la ubicación exacta para ensamblar componentes, motores y otras partes necesarias. Este proceso nos permitió generar un modelo CAD listo para la impresión.
 
 Sin embargo, debido a restricciones de tiempo y presupuesto, decidimos asumir el desafío de fabricar el modelo por nuestra cuenta. Nos propusimos recrear el modelo lo más parecido posible, utilizando como guía las medidas de los planos del CAD original y materiales reciclados con la mejor calidad posible.
 
@@ -71,8 +42,6 @@ Sin embargo, debido a restricciones de tiempo y presupuesto, decidimos asumir el
 
 ![WhatsApp Image 2023-11-30 at 10 13 50 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/b3af0007-91d1-4bda-9624-aa8c909e599c)
 
-file:///home/stefsl-pc/Descargas/WhatsApp%20Image%202023-11-30%20at%2010.14.14%20PM.jpeg
-
 ![WhatsApp Image 2023-11-30 at 10 14 41 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/df7e331b-c5ae-4e81-9c32-b2ffa1ba6f1c)
 
 ![WhatsApp Image 2023-11-30 at 10 15 55 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/753d2cd1-2186-4150-ba45-8a1eef93e705)
@@ -82,6 +51,51 @@ file:///home/stefsl-pc/Descargas/WhatsApp%20Image%202023-11-30%20at%2010.14.14%2
 ![WhatsApp Image 2023-11-30 at 10 16 49 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/88baf02d-8289-45cf-991a-1764caa5660a)
 
 ![WhatsApp Image 2023-11-30 at 10 17 19 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/3af4a8b2-a572-4aba-a27e-32a550cbd61e)
+
+![WhatsApp Image 2023-11-30 at 10 17 44 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/62ee70eb-62a6-439d-b0c5-c094fde2a673)
+
+![WhatsApp Image 2023-11-30 at 10 18 13 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/fe0a4f8f-e9b1-4c61-a7c0-cb5b7e0d3fbe)
+
+![WhatsApp Image 2023-11-30 at 10 48 47 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/5d337110-72be-4d5b-a16b-f67a31e01b9a)
+
+![Captura desde 2023-12-12 16-38-56](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/ef9222a6-69b0-47ad-a59e-f65cdf78d4e7)
+
+![Captura desde 2023-12-12 16-41-05](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/51b3dfb9-5c23-4f6a-98d9-83df9117ff21)
+
+![Captura desde 2023-12-12 16-46-04](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/c1ee8499-94ac-47d2-a109-7cbf965dccbd)
+
+![Captura desde 2023-12-12 16-49-15](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/5d8634b3-752a-4c77-abd2-00a870ffc713)
+
+![Captura desde 2023-12-12 16-52-18](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/2cc87f20-d193-4f9e-8abb-e7d2404a2c8a)
+
+![Captura desde 2023-12-12 16-52-18](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/eb5595f8-091b-4663-8738-22d9a31027ad)
+
+![Captura desde 2023-12-12 16-52-42](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/3263d983-332c-4088-a6d9-6c7263a96437)
+
+![Captura desde 2023-12-12 16-53-26](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/2709f234-cdf2-4e39-b677-6d5b08bc568c)
+
+![Captura desde 2023-12-12 16-57-28](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/f6238a3d-daed-4d0f-bb17-e70f0141485f)
+
+![Captura desde 2023-12-12 16-59-32](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/39245048-c83e-47f5-aab8-05e8102218b7)
+
+![Captura desde 2023-12-12 16-59-48](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/59e39ff4-2b0f-4417-b8c0-13c1175a9ca3)
+
+![Captura desde 2023-12-12 17-01-06](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/90d45b5e-74ec-4744-9e48-9792780aff79)
+
+![Captura desde 2023-12-12 17-01-20](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/d9f0c78f-9483-478f-b27f-3a26aa1b4b12)
+
+![Captura desde 2023-12-12 17-05-05](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/feded2db-b735-45a5-8c9f-0dbb84981773)
+
+![Captura desde 2023-12-12 17-10-24](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/eee7a90b-cd26-4e6b-a58b-6f708b0c139c)
+
+![Captura desde 2023-12-12 17-31-11](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/00e40148-de8b-4438-a593-894da4a0c613)
+
+![Captura desde 2023-12-12 17-33-10](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/5099f75e-4992-45cf-9070-c7f59c3ce43f)
+
+
+
+
+
 
 
 ***
