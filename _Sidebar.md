@@ -1,6 +1,6 @@
 - [Home](#home)
-- [Authors](#authors)
-  - [Authors](#authors)
+- [Authors](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Authors#authors)
+  - [Authors](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Authors#authors)
 - [Introduction](#introduction)
   - [English](#english)
   - [Introduction](#introduction)
