@@ -23,7 +23,8 @@ The idea comes from a Monica's little niece that used to play with all of her to
 This idea was translated into a concept model for a mobile robot that had the mechanism to carry toys on the back that is capable of opening by itself to store all the toys. In addition to that, the robot would be able to circulate around the room in order to create an engaging and interactive play experience for children. Furthering the concept of merging playfulness with education, the robot is designed to teach robotic concept in both the construction and understanding of robotics. Moreover, the robot is equipped with interactive elements that engage children in a dynamic learning environment. Through its room-circling capabilities, the robot transforms playtime into an immersive educational adventure, stimulating curiosity and creativity. The automatic opening mechanism on its back not only facilitates toy storage but also showcases a practical application of engineering principles.
 
 ### Concept Model
-![image](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/3b4699ff-68c9-4088-aa4f-82f0ad34bb48 "Concept 3D render of first model.")
+![image](https://raw.githubusercontent.com/galia-urjc/Mecatronica-Proyecto/main/3d%20render.jpeg "Concept 3D render of the first model.")
+
 
 
 ***
