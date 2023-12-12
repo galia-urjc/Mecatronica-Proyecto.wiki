@@ -24,7 +24,7 @@ This idea was translated into a concept model for a mobile robot that had the me
 
 ### Concept Model
 ![Concept 3D render of the first model.](https://raw.githubusercontent.com/galia-urjc/Mecatronica-Proyecto/main/3d%20render.jpeg)  
-  Concept 3D render of the first model.
+    Concept 3D render of the first model.
 
 ***
 # Materials
