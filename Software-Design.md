@@ -1,6 +1,13 @@
 ### English
 # Software Design
 ***
+### Breakdown
+The project is divided in multiple parts, as it has programming on the two separate Arduinos. One is based on C++ and the other one was made in OpenPLC as a further introduction to Ladder Logic (LL) for automation. The Arduino program was created as the core for the functions of the robot and LL was used to create the logic for the storage unit. In addition, it contains communication between both systems in order to get the proper functionality of the stoppage and storage mechanisms.
+
+### Arduino
+For the development of the robot, we used the line tracking module in order to make the robot advance. This module enables the robot to autonomously follow predefined paths by detecting and interpreting lines on the surface. The other component is the H-bridge, that allows us to change the polarity and give power to the motors in order to make the robot advance. It contains as well the main logic of the project for the functinality.
+
+Here is the code that is used to program the robot.
 ```
 //Line Tracking IO define
 #define LT_R !digitalRead(10)
@@ -92,6 +99,10 @@ void loop() {
 }
 ```
 
+### OpenPLC
+AQUI DICE GALIA COMO SE PROGRAMA
+
+Regarding the functionality of this part, 
 
 ******
 ### Español
