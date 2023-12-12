@@ -19,10 +19,17 @@ Para el modelado, empezamos con el requisito de utilizar un software libre, Free
 
 Sin embargo, debido a restricciones de tiempo y presupuesto, decidimos asumir el desafío de fabricar el modelo por nuestra cuenta. Nos propusimos recrear el modelo lo más parecido posible, utilizando como guía las medidas de los planos del CAD original y materiales reciclados con la mejor calidad posible.
 
+Las suientes son imágenes que muestran cada pieza del CAD junto con sus respectivas medidas:
+
+Base del Robot
+
+Para construir la base, nuestro objetivo inicial fue igualar el tamaño del prototipo a las especificaciones del CAD, lo que resultó en un panel rectangular de 23 cm de largo y 13 cm de ancho, como se muestra a continuación.
 
 ![WhatsApp Image 2023-11-30 at 8 54 20 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/950e8a73-f626-4d11-a759-30472fc9840c)
 
 ![WhatsApp Image 2023-11-30 at 8 54 53 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/000fa81d-21cc-4489-9c91-fbd469f70d82)
+
+Posteriormente, diseñamos rectángulos adicionales destinados a cortes específicos. Estos cortes fueron calculados estratégicamente para asegurar que no obstaculizaran el ensamblaje general."
 
 ![WhatsApp Image 2023-11-30 at 8 55 54 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/fda1db88-2993-4e5d-b670-761e225825ef)
 
