@@ -1,5 +1,5 @@
 ### English
-# Mechanic Design
+# Mechanical Design
 ***
 
 
