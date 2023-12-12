@@ -35,6 +35,10 @@ file:///home/stefsl-pc/Descargas/WhatsApp%20Image%202023-11-30%20at%2010.14.14%2
 
 ![WhatsApp Image 2023-11-30 at 10 16 22 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/d29770c2-0d2b-44bb-ad63-f04e12b568ee)
 
+![WhatsApp Image 2023-11-30 at 10 16 49 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/917f084e-39fc-4abc-ac14-07b5a9c3b6b6)
+
+![WhatsApp Image 2023-11-30 at 10 17 19 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/70c63f63-2599-42d3-85d3-7af10918634b)
+
 
 ******
 ### Español
@@ -72,6 +76,12 @@ file:///home/stefsl-pc/Descargas/WhatsApp%20Image%202023-11-30%20at%2010.14.14%2
 ![WhatsApp Image 2023-11-30 at 10 14 41 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/df7e331b-c5ae-4e81-9c32-b2ffa1ba6f1c)
 
 ![WhatsApp Image 2023-11-30 at 10 15 55 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/753d2cd1-2186-4150-ba45-8a1eef93e705)
+
+![WhatsApp Image 2023-11-30 at 10 16 22 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/2bf6c5f0-d256-4a12-b815-86041fd7965d)
+
+![WhatsApp Image 2023-11-30 at 10 16 49 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/88baf02d-8289-45cf-991a-1764caa5660a)
+
+![WhatsApp Image 2023-11-30 at 10 17 19 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/3af4a8b2-a572-4aba-a27e-32a550cbd61e)
 
 
 ***
