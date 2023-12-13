@@ -56,10 +56,11 @@ Después, procedimos a diseñar la segunda base considerando la inclusión de se
 
 ![WhatsApp Image 2023-11-30 at 10 13 22 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/49c418cb-e40b-46a3-8f7b-a515a1aedbc9)
 
-
 ![WhatsApp Image 2023-11-30 at 10 13 50 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/b3af0007-91d1-4bda-9624-aa8c909e599c)
 
 ![WhatsApp Image 2023-11-30 at 10 14 41 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/df7e331b-c5ae-4e81-9c32-b2ffa1ba6f1c)
+
+Posteriormente trabajamos en la realización de lo que seria nuestra cubierta en los lados ambos son iguales. 
 
 ![WhatsApp Image 2023-11-30 at 10 15 55 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/753d2cd1-2186-4150-ba45-8a1eef93e705)
 
