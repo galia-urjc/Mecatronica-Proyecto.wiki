@@ -60,7 +60,7 @@ Después, procedimos a diseñar la segunda base considerando la inclusión de se
 
 ![WhatsApp Image 2023-11-30 at 10 14 41 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/df7e331b-c5ae-4e81-9c32-b2ffa1ba6f1c)
 
-Posteriormente trabajamos en la realización de lo que seria nuestra cubierta en los lados ambos son iguales. 
+Posteriormente trabajamos en la realización de lo que seria nuestra cubierta en los lados ambos son iguales. Poniendo primeramente un rectangulo con medidas de alto y ancho esperados.
 
 ![WhatsApp Image 2023-11-30 at 10 15 55 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/753d2cd1-2186-4150-ba45-8a1eef93e705)
 
