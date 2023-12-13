@@ -99,9 +99,16 @@ Posteriormente, diseñamos rectángulos adicionales destinados a cortes específ
 
 ![Captura desde 2023-12-12 17-33-10](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/5099f75e-4992-45cf-9070-c7f59c3ce43f)
 
+![Captura desde 2023-12-13 13-17-27](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/9cb4ac18-9522-4826-9a97-0bcf3551491a)
 
 
+![Captura desde 2023-12-13 13-16-43](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/32f2d4cf-56bc-4724-a592-71ea34d6c773)
 
+![Captura desde 2023-12-13 13-16-15](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/2b95d751-c193-4173-9ebd-9e138a2b88e0)
+
+![Captura desde 2023-12-13 13-15-29](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/28479de4-dd3c-4b26-bf3b-d61fbfe63d60)
+
+![Captura desde 2023-12-13 13-14-43](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/e0ec6773-802a-42ae-95e8-43b0158f9664)
 
 
 
