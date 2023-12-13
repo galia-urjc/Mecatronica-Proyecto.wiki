@@ -31,15 +31,22 @@ Asignamos una altura de 0.5 cm a la base. Para añadir un toque estilístico, co
 
 ![WhatsApp Image 2023-11-30 at 8 54 53 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/000fa81d-21cc-4489-9c91-fbd469f70d82)
 
-Posteriormente, diseñamos rectángulos adicionales destinados a cortes específicos. Estos cortes fueron calculados estratégicamente para asegurar que no obstaculizaran el ensamblaje general."
+Posteriormente, diseñamos rectángulos adicionales destinados a cortes específicos. Estos cortes fueron calculados estratégicamente para asegurar que no obstaculizaran el ensamblaje general.
 
 ![WhatsApp Image 2023-11-30 at 8 55 54 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/fda1db88-2993-4e5d-b670-761e225825ef)
 
+Después de establecer una referencia, trazamos dos círculos a la misma altura en cada extremo. Estos círculos servirían como guía para las medidas de los siguientes, facilitando el ensamblaje y la inserción de los tornillos.
+
 ![WhatsApp Image 2023-11-30 at 8 56 27 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/7897f3cd-3abd-49c7-8aaa-884f72410fb2)
+
+Después trazamos los círculos donde se colocarían los tornillos para fijar la placa, instalar los motores, la pila, los Arduinos y demás componentes. Estos círculos marcados servirían como puntos de referencia para el montaje preciso de cada elemento en su lugar correspondiente.
 
 ![WhatsApp Image 2023-11-30 at 8 56 51 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/6d3e0ee0-c19e-49ee-a330-d427e3b8e9bf)
 
+La base final quedó como esperábamos. Es importante resaltar que desde el inicio del diseño ya teníamos claro qué elementos irían dentro, cómo se montarían y qué tipo de soporte requerirían. Esta anticipación nos permitió lograr una base que cumplía con todos los requisitos establecidos previamente.
+
 ![WhatsApp Image 2023-11-30 at 9 08 14 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/06f9fa04-5748-40f4-8ed0-69d2a6937b85)
+
 
 ![WhatsApp Image 2023-11-30 at 9 08 33 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/18c7e8b1-600d-48a0-941d-e2eae23af6e8)
 
