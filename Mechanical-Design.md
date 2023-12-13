@@ -52,9 +52,10 @@ La base final quedó como esperábamos. Es importante resaltar que desde el inic
 
 ![WhatsApp Image 2023-11-30 at 9 08 53 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/c0f93630-f768-4d15-b2fc-3800a1aa2770)
 
-Después, procedimos a diseñar la segunda base considerando la inclusión de separadores entre ambas bases. Estos separadores serán fundamentales para organizar y acomodar todos los elementos en el interior de manera adecuada.
+Después, procedimos a diseñar la segunda base considerando la inclusión de separadores entre ambas bases. Estos separadores serán fundamentales para organizar y acomodar todos los elementos en el interior de manera adecuada. Por lo que se puede observar tenemos diferentes barrenos pues son diferentes necesesidades para cada placa una tendria los arduinos otra los motores, etc.
 
 ![WhatsApp Image 2023-11-30 at 10 13 22 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/49c418cb-e40b-46a3-8f7b-a515a1aedbc9)
+
 
 ![WhatsApp Image 2023-11-30 at 10 13 50 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/b3af0007-91d1-4bda-9624-aa8c909e599c)
 
