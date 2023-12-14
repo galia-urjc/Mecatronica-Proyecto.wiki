@@ -72,6 +72,8 @@ Después, procedimos a diseñar cortes estratégicos para crear franjas decorati
 
 ![WhatsApp Image 2023-11-30 at 10 16 49 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/88baf02d-8289-45cf-991a-1764caa5660a)
 
+Por ultimo nuestra parte lateral terminada es de esta manera y se puede utilizar para ambos lados.
+
 ![WhatsApp Image 2023-11-30 at 10 17 19 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/3af4a8b2-a572-4aba-a27e-32a550cbd61e)
 
 ![WhatsApp Image 2023-11-30 at 10 17 44 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/62ee70eb-62a6-439d-b0c5-c094fde2a673)
