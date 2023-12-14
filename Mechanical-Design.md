@@ -92,6 +92,7 @@ Para el soporte del sensor ultrasónico, optamos por un archivo CAD previamente 
 
 ![Captura desde 2023-12-12 16-41-05](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/51b3dfb9-5c23-4f6a-98d9-83df9117ff21)
 
+
 ![Captura desde 2023-12-12 16-46-04](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/c1ee8499-94ac-47d2-a109-7cbf965dccbd)
 
 ![Captura desde 2023-12-12 16-49-15](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/5d8634b3-752a-4c77-abd2-00a870ffc713)
