@@ -100,7 +100,6 @@ Despues procedimos a hacer un diseño para nuestro contenedor el que posteriorme
 
 Ya que terminamos el bote comenzamos con lo que seria el techo donde se uso un ensamble de varios rectangulos con inclinación.
 
-![Captura desde 2023-12-12 16-52-18](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/eb5595f8-091b-4663-8738-22d9a31027ad)
 
 ![Captura desde 2023-12-12 16-52-42](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/3263d983-332c-4088-a6d9-6c7263a96437)
 
