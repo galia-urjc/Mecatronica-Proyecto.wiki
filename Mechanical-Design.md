@@ -64,7 +64,7 @@ Posteriormente trabajamos en la realización de lo que seria nuestra cubierta en
 
 ![WhatsApp Image 2023-11-30 at 10 15 55 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/753d2cd1-2186-4150-ba45-8a1eef93e705)
 
-Despues realizamos unos rectangulos medidos con la base ya que necesitabamos dejar huecos para las llantas y dejamos un hueco pequeño.
+Posteriormente, creamos rectángulos utilizando medidas basadas en la longitud de la base. Esta acción fue necesaria para dejar espacio adecuado destinado a las llantas.
 
 ![WhatsApp Image 2023-11-30 at 10 16 22 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/2bf6c5f0-d256-4a12-b815-86041fd7965d)
 
