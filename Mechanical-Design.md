@@ -98,6 +98,8 @@ Despues procedimos a hacer un diseño para nuestro contenedor el que posteriorme
 
 ![Captura desde 2023-12-12 16-49-15](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/5d8634b3-752a-4c77-abd2-00a870ffc713)
 
+Ya que terminamos el bote comenzamos con lo que seria el techo donde se uso un ensamble de varios rectangulos con inclinación.
+
 ![Captura desde 2023-12-12 16-52-18](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/2cc87f20-d193-4f9e-8abb-e7d2404a2c8a)
 
 ![Captura desde 2023-12-12 16-52-18](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/eb5595f8-091b-4663-8738-22d9a31027ad)
