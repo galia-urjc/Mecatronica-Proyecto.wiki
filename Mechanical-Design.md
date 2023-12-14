@@ -68,6 +68,8 @@ Posteriormente, creamos rectángulos utilizando medidas basadas en la longitud d
 
 ![WhatsApp Image 2023-11-30 at 10 16 22 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/2bf6c5f0-d256-4a12-b815-86041fd7965d)
 
+Después, procedimos a diseñar cortes estratégicos para crear franjas decorativas exclusivas en la estructura.
+
 ![WhatsApp Image 2023-11-30 at 10 16 49 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/88baf02d-8289-45cf-991a-1764caa5660a)
 
 ![WhatsApp Image 2023-11-30 at 10 17 19 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/3af4a8b2-a572-4aba-a27e-32a550cbd61e)
