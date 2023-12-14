@@ -76,9 +76,15 @@ Por ultimo nuestra parte lateral terminada es de esta manera y se puede utilizar
 
 ![WhatsApp Image 2023-11-30 at 10 17 19 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/3af4a8b2-a572-4aba-a27e-32a550cbd61e)
 
+Para la sección frontal, empleamos un rectángulo de aproximadamente 92 mm por 14 mm, destinado a proporcionar altura a la parte superior de la estructura. Esta misma medida podría adaptarse para otras secciones, como la parte trasera o cualquier área que requiriera mayor elevación, simplemente ajustando las dimensiones.
+
+
 ![WhatsApp Image 2023-11-30 at 10 17 44 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/62ee70eb-62a6-439d-b0c5-c094fde2a673)
 
+Para el soporte del sensor ultrasónico, optamos por un archivo CAD previamente disponible en GrabCAD. Nuestro trabajo principal consistió en convertir los archivos al formato específico que necesitábamos para su integración en el proyecto.
+
 ![WhatsApp Image 2023-11-30 at 10 18 13 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/fe0a4f8f-e9b1-4c61-a7c0-cb5b7e0d3fbe)
+
 
 ![WhatsApp Image 2023-11-30 at 10 48 47 PM](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/5d337110-72be-4d5b-a16b-f67a31e01b9a)
 
