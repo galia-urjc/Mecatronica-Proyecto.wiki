@@ -92,17 +92,19 @@ Para el soporte del sensor ultrasónico, optamos por un archivo CAD previamente 
 
 ![Captura desde 2023-12-12 16-41-05](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/51b3dfb9-5c23-4f6a-98d9-83df9117ff21)
 
-Despues procedimos a hacer un diseño para nuestro contenedor el que posteriormente ira dentro del carrito.
+Nos adentramos en el diseño de un contenedor destinado a colocarse dentro del carrito. Este elemento fue elaborado para optimizar su funcionalidad y ajustarse perfectamente al lugar designado en el vehículo.
 
 ![Captura desde 2023-12-12 16-46-04](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/c1ee8499-94ac-47d2-a109-7cbf965dccbd)
 
 ![Captura desde 2023-12-12 16-49-15](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/5d8634b3-752a-4c77-abd2-00a870ffc713)
 
-Ya que terminamos el bote comenzamos con lo que seria el techo donde se uso un ensamble de varios rectangulos con inclinación.
+Una vez completado la construcción del contenedor, avanzamos con la estructura del techo. Para esta etapa, creamos un ensamblaje utilizando una serie de rectángulos con inclinaciones calculadas. Además, aplicamos nuestros conocimientos de ensamblaje para crear los espacios necesarios, que nos ayudo a la integración perfecta de estos techos.
 
 ![Captura desde 2023-12-12 16-52-42](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/3263d983-332c-4088-a6d9-6c7263a96437)
 
 ![Captura desde 2023-12-12 16-53-26](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/2709f234-cdf2-4e39-b677-6d5b08bc568c)
+
+En nuestro proceso de desarrollo en CAD, encontramos diseños de llantas en GrabCAD. Modificamos estos diseños para asegurar su compatibilidad con nuestro motor, también obtenido de GrabCAD. A continuación, presentaremos este ensamblaje, marcando un paso significativo en la comprensión de las técnicas de ensamblaje en CAD. Esta comprensión fundamental nos guio futuramente el ensamblaje final de todos los componentes.
 
 ![Captura desde 2023-12-12 16-57-28](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/f6238a3d-daed-4d0f-bb17-e70f0141485f)
 
@@ -111,6 +113,8 @@ Ya que terminamos el bote comenzamos con lo que seria el techo donde se uso un e
 ![Captura desde 2023-12-12 16-59-48](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/59e39ff4-2b0f-4417-b8c0-13c1175a9ca3)
 
 ![Captura desde 2023-12-12 17-01-06](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/90d45b5e-74ec-4744-9e48-9792780aff79)
+
+También creamos espaciadores diseñados específicamente para dejar un espacio adecuado entre las bases. Esto fue para poner los motores dentro y arriba de la base dos poner los arduinos, la pila, el boton para encender, conexiones, la protección, la protoboard y el ultrasonico.
 
 ![Captura desde 2023-12-12 17-01-20](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/d9f0c78f-9483-478f-b27f-3a26aa1b4b12)
 
