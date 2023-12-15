@@ -3,8 +3,6 @@
 ***
 ***
 
-
-
 ******
 ### Español
 # Diseño Eléctrico
