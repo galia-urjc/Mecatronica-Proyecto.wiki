@@ -17,6 +17,7 @@ Para la realización de esta práctica, se utilizaron componentes fáciles de co
 * Servo
 * Módulo bluetooth
 * Sensor ultrasónico
+* Motor DC
 
 Así como todo, antes de empezar con la práctica primero se necesita entender la teoría, por lo tanto, a continuación con ayuda de algunos videos entenderemos conceptos que ayudarán a poder modificar cualquier conexión en caso de necesitarlo o quererlo.
 
