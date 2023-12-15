@@ -17,6 +17,14 @@ In the case of a white surface, which has a high reflectance value, more infrare
 ![image](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/a6e6e39a-fc54-4fe0-ad05-ec1f87c9458f)  
 IR sensor detection diagram
 
+### Steps
+Step 1: 
+Step 2: 
+Step 3: 
+Step $: 
+Step 4: 
+Step 5: 
+
 Here is the code that is used to program the robot:
 ```c++
 //Line Tracking IO define
@@ -138,7 +146,152 @@ Regarding the functionality of this part,
 ### Español
 # Paso 4: Diseño Software
 ***
+### Desglose
+El proyecto está dividido en múltiples partes, ya que involucra programación en dos Arduinos separados. Uno está basado en C++ y el otro fue creado en OpenPLC como una introducción adicional a la Lógica de Escalera (LL) para la automatización. El programa de Arduino se creó como el núcleo para las funciones del robot, y LL se utilizó para crear la lógica de la unidad de almacenamiento. Además, contiene comunicación entre ambos sistemas para lograr la funcionalidad adecuada de los mecanismos de parada y almacenamiento.
 
+### Arduino
+Para el desarrollo del robot, utilizamos el módulo de seguimiento de línea para hacer que el robot avance. Este módulo permite que el robot siga de manera autónoma rutas predefinidas mediante la detección e interpretación de líneas en la superficie. El otro componente es el puente H, que nos permite cambiar la polaridad y suministrar energía a los motores para hacer que el robot avance. También contiene la lógica principal del proyecto para la funcionalidad.
 
+### Teoría del Seguidor de Línea
+El módulo seguidor de línea tiene tres sensores infrarrojos que dan como entrada tres señales digitales. Cada sensor produce una señal digital en respuesta al contraste de color entre la línea y su entorno. Para mejorar la adaptabilidad, el módulo incluye un potenciómetro para ajustar la sensibilidad. Este mecanismo de detección de línea basado en color hace que el módulo sea efectivo para aplicaciones como sistemas robóticos o vehículos automatizados, asegurando un seguimiento confiable a lo largo de rutas designadas al responder a cambios en el color de la superficie.
+
+El módulo seguidor de línea opera en el concepto de valor de reflectancia, que es una medida de cuánta luz es reflejada por una superficie. Incluye un LED infrarrojo (IR) y un fotodiodo para cada sensor. El LED IR emite luz infrarroja sobre la superficie, y el fotodiodo mide la cantidad de luz reflejada.
+
+En el caso de una superficie blanca, que tiene un alto valor de reflectancia, más luz infrarroja rebota hacia el fotodiodo, resultando en una señal más fuerte. Por el contrario, una superficie negra con un valor de reflectancia más bajo absorbe más luz, produciendo una señal más débil.
+
+![imagen](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/a6e6e39a-fc54-4fe0-ad05-ec1f87c9458f)  
+Diagrama de detección del sensor IR
+
+### Pasos
+Paso 1: 
+Paso 2: 
+Paso 3: 
+Paso $: 
+Paso 4: 
+Paso 5: 
+
+Aquí está el código que se utiliza para programar el robot:
+
+```c++
+//Definición de E/S de seguimiento de línea
+#define LT_R !digitalRead(10)
+#define LT_M !digitalRead(4)
+#define LT_L !digitalRead(2)
+
+#define ENA 5
+#define ENB 6
+#define IN1 7
+#define IN2 8
+#define IN3 9
+#define IN4 11
+
+int irSense = 3;
+int val = 0;
+
+#define carSpeed 150
+
+void adelante(){
+  analogWrite(ENA, carSpeed);
+  analogWrite(ENB, carSpeed);
+  digitalWrite(IN1, HIGH);
+  digitalWrite(IN2, LOW);
+  digitalWrite(IN3, LOW);
+  digitalWrite(IN4, HIGH);
+  Serial.println("¡Ir hacia adelante!");
+}
+
+void atrás(){
+  analogWrite(ENA, carSpeed);
+  analogWrite(ENB, carSpeed);
+  digitalWrite(IN1, LOW);
+  digitalWrite(IN2, HIGH);
+  digitalWrite(IN3, HIGH);
+  digitalWrite(IN4, LOW);
+  Serial.println("¡Ir hacia atrás!");
+}
+
+void izquierda(){
+  analogWrite(ENA, carSpeed);
+  analogWrite(ENB, carSpeed);
+  digitalWrite(IN1, LOW);
+  digitalWrite(IN2, HIGH);
+  digitalWrite(IN3, LOW);
+  digitalWrite(IN4, HIGH);
+  Serial.println("¡Ir hacia la izquierda!");
+}
+
+void derecha(){
+  analogWrite(ENA, carSpeed);
+  analogWrite(ENB, carSpeed);
+  digitalWrite(IN1, HIGH);
+  digitalWrite(IN2, LOW);
+  digitalWrite(IN3, HIGH);
+  digitalWrite(IN4, LOW); 
+  Serial.println("¡Ir hacia la derecha!");
+} 
+
+void detener(){
+   digitalWrite(ENA, LOW);
+   digitalWrite(ENB, LOW);
+   Serial.println("¡Detener!");
+} 
+
+void setup(){
+  Serial.begin(9600);
+  pinMode(10,INPUT);
+  pinMode(4,INPUT);
+  pinMode(2,INPUT);
+  pinMode(irSense, INPUT);
+}
+
+void loop() {
+  val = digitalRead(irSense);
+  if(val == 0){
+    detener();
+  }
+  else if(LT_M){
+    adelante();
+  }
+  else if(LT_R) { 
+    derecha();
+    //while(LT_R);                             
+  }   
+  else if(LT_L) {
+    izquierda();
+    //while(LT_L);  
+  }
+}
+```
+El código anterior se divide en 6 componentes principales y características:
+
+1. Definición de sensores del módulo de seguimiento de línea  
+   LT_R, LT_M, LT_L son las variables que van a recibir los datos provenientes de los pines 10, 4 y 2 respectivamente, los cuales se niegan para que las señales estén en ALTO cuando estén fuera de la pista.
+
+2. Definición de controles de motor  
+   Define las asignaciones de pines para el control del motor, incluida la velocidad del motor (ENA y ENB para PWM), y cuatro pines digitales (IN1, IN2, IN3, IN4) para controlar la dirección del motor.
+
+3. Definición de constantes y variables  
+   irSense: Representa el pin de entrada analógica para un sensor infrarrojo.  
+   val: Almacena el valor digital leído del sensor infrarrojo.  
+   carSpeed: Establece la velocidad del motor.
+
+4. Funciones de control de motor  
+   adelante(), atrás(), izquierda(), derecha(): Funciones para controlar el movimiento del robot en diferentes direcciones ajustando la velocidad y dirección del motor.  
+   detener(): Detiene el robot estableciendo los pines de control del motor en BAJO.
+
+5. Función de configuración  
+   Inicializa la comunicación serial y establece el pinMode como pines de entrada.
+
+6. Función de bucle (lógica continua)  
+   Lee el valor digital del sensor infrarrojo (irSense).  
+   Si el sensor detecta una línea (val == 0), se llama a la función detener().  
+   Si el sensor central (LT_M) detecta la línea, el robot avanza.  
+   Si el sensor derecho (LT_R) detecta la línea, el robot gira a la derecha.  
+   Si el sensor izquierdo (LT_L) detecta la línea, el robot gira a la izquierda.
+
+### OpenPLC
+AQUI DICE GALIA COMO SE PROGRAMA
+
+Regarding the functionality of this part, 
 
 ***
