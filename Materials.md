@@ -9,7 +9,7 @@
 | 1 | IO Expansion Board | 5 EUR | Additional ports |
 | 1 | Ultrasonic Sensor | 6 EUR | Distance measurement |
 | 1 | Line Tracking Module | 6 EUR | Path follower |
-| 1 | Bluetooth Module | 7 EUR | Communication method |
+| 1 | Bluetooth Module HC-06 | 7 EUR | Communication method |
 | 4 | Tires | 1 EUR | Common for electronic projects |
 | 4 | DC Motors | 1.50 EUR | Gear-motor |
 | 1 | Cell Box | 17 EUR | Lithium battery |
