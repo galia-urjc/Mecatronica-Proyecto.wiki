@@ -1,5 +1,5 @@
 ### English
-# Step 3: Software Design
+# Step 4: Software Design
 ***
 ### Breakdown
 The project is divided in multiple parts, as it has programming on the two separate Arduinos. One is based on C++ and the other one was made in OpenPLC as a further introduction to Ladder Logic (LL) for automation. The Arduino program was created as the core for the functions of the robot and LL was used to create the logic for the storage unit. In addition, it contains communication between both systems in order to get the proper functionality of the stoppage and storage mechanisms.
@@ -8,7 +8,14 @@ The project is divided in multiple parts, as it has programming on the two separ
 For the development of the robot, we used the line tracking module in order to make the robot advance. This module enables the robot to autonomously follow predefined paths by detecting and interpreting lines on the surface. The other component is the H-bridge, that allows us to change the polarity and give power to the motors in order to make the robot advance. It contains as well the main logic of the project for the functionality.
 
 ### Line Follower Theory
+The line follower module has three infrared sensors that give as an input three digital signals.Each sensor produces a digital signal in response to the color contrast between the line and its surroundings. To enhance adaptability, the module includes a potentiometer for sensitivity adjustment. This color-based line detection mechanism makes the module effective for applications like robotic systems or automated vehicles, ensuring reliable tracking along designated paths by responding to changes in surface color.
 
+The line follower module operates on the concept of reflectance value, which is a measure of how much light is reflected by a surface. It comprises an Infrared (IR) LED and a photo diode for each sensor. The IR LED emits infrared light onto the surface, and the photo diode measures the amount of reflected light.
+
+In the case of a white surface, which has a high reflectance value, more infrared light is bounced back to the photo diode, resulting in a stronger signal. Conversely, a black surface with a lower reflectance value absorbs more light, producing a weaker signal.
+
+![image](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/a6e6e39a-fc54-4fe0-ad05-ec1f87c9458f)
+IR sensor detection diagram
 
 Here is the code that is used to program the robot:
 ```c++
@@ -109,7 +116,7 @@ Regarding the functionality of this part,
 
 ******
 ### Español
-# Paso 3: Diseño Software
+# Paso 4: Diseño Software
 ***
 
 
