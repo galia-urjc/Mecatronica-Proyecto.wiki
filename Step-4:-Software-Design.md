@@ -292,7 +292,7 @@ El código anterior se divide en 6 componentes principales y características:
    Si el sensor izquierdo (LT_L) detecta la línea, el robot gira a la izquierda.
 
 ### OpenPLC
-En cuanto a la funcionalidad de esta parte, utilizamos LL para crear la lógica y programar el contenedor desde el carro, así como para desarrollar la funcionalidad de aprendizaje adicional.
+En cuanto a la funcionalidad de esta parte, utilizamos LL para crear la lógica y programar el contenedor del carro, así como para desarrollar la funcionalidad de aprendizaje adicional.
 
 AQUI DICE GALIA COMO SE PROGRAMA
 
