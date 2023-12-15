@@ -110,12 +110,24 @@ void loop() {
 ```
 The previous code is divided in 6 core components and features:
 1. Definition of line tracking module sensors  
-  hola
-2. Definition of motor controls
-3. Definition of constants and variables
-4. Motor control functions
-5. Setup function
-6. Loop function (continuous logic)
+  LT_R, LT_M, LT_L are the variables that are going to receive the data coming from pins 10, 4 and 2 respectively, which is negated to make it so that the signals are HIGH when its out of the track.
+2. Definition of motor controls  
+  Defines the pin assignments for motor control, including motor speed (ENA and ENB for PWM), and four digital pins (IN1, IN2, IN3, IN4) for controlling the motor direction.
+3. Definition of constants and variables  
+  irSense: Represents the analog input pin for an infrared sensor.  
+  val: Stores the digital value read from the infrared sensor.  
+  carSpeed: Sets the motor speed.
+4. Motor control functions  
+  forward(), back(), left(), right(): Functions to control the robot's movement in different directions by adjusting motor speed and direction.  
+  stop(): Stops the robot by setting motor control pins to LOW.
+5. Setup function  
+  Initializes serial communication and sets the pinMode as input pins.
+6. Loop function (continuous logic)  
+  Reads the digital value from the infrared sensor (irSense).  
+  If the sensor detects a line (val == 0), the stop() function is called.  
+  If the center sensor (LT_M) detects the line, the robot moves forward.  
+  If the right sensor (LT_R) detects the line, the robot turns right.  
+  If the left sensor (LT_L) detects the line, the robot turns left.
 
 ### OpenPLC
 AQUI DICE GALIA COMO SE PROGRAMA
