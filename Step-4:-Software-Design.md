@@ -108,7 +108,14 @@ void loop() {
   }
 }
 ```
-
+The previous code is divided in 6 core components and features:
+1. Definition of line tracking module sensors  
+  hola
+2. Definition of motor controls
+3. Definition of constants and variables
+4. Motor control functions
+5. Setup function
+6. Loop function (continuous logic)
 
 ### OpenPLC
 AQUI DICE GALIA COMO SE PROGRAMA
