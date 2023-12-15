@@ -9,12 +9,18 @@
 ***
 Las conexiones eléctricas son vitales para el suministro de energía, la transmisión de datos y la interconexión entre componentes electrónicos, motores y sensores. Facilitan la comunicación de datos desde y hacia el sistema de control, permiten el control preciso de motores y actuadores, y posibilitan la integración electromecánica al conectar eficientemente componentes mecánicos y electrónicos. Un diseño cuidadoso de las conexiones eléctricas también ayuda a evitar interferencias electromagnéticas y ruido que podrían afectar el rendimiento del sistema, garantizando así un funcionamiento robusto y eficiente del proyecto mecatrónico.
 
-Así como todo, antes de empezar con la práctica primero se necesita entender la teoría, por lo tanto, a continuación entenderemos algunos conceptos que ayudarán a poder modificar cualquier conexión en caso de necesitarlo o quererlo.
+Para la realización de esta práctica, se utilizaron componentes fáciles de conseguir, se muestran a continuación:
 
-## Componentes electrónicos utilizados:
-* Arduino:Arduino es una plataforma de prototipado electrónico con una placa basada en un microcontrolador y un entorno de desarrollo de código abierto. Permite la programación de los pines para diversas funciones como entrada, salida, PWM, etc.
+## Componentes utilizados en esta práctica:
 
-*Servo: Un servo es un dispositivo electromecánico que utiliza un motor controlado electrónicamente para realizar movimientos precisos en respuesta a señales de control. Los servos son comúnmente utilizados en proyectos de mecatrónica y robótica para controlar un brazo, una hélice, etc. Un servo tiene tres cables: Voltaje (VCC), Tierra(GND), y señal de control (OUT). El pin de salida se conecta a pines PWM (modulación de ancho de pulso).
+* Arduino
+* Servo
+* Módulo bluetooth
+* Sensor ultrasónico
+
+Así como todo, antes de empezar con la práctica primero se necesita entender la teoría, por lo tanto, a continuación con ayuda de algunos videos entenderemos conceptos que ayudarán a poder modificar cualquier conexión en caso de necesitarlo o quererlo.
+
+
 
 
 
