@@ -8,10 +8,10 @@ The project is divided in multiple parts, as it has programming on the two separ
 Step 1: Download and install Arduino IDE - [How to install Arduino IDE.](https://youtu.be/2AZQfieHv9g?si=sSljWfEAx8T_d9DQ)  
 Step 2: Familiarize with C++ language and Arduino environment - [Learn Arduino for begginers.](https://youtube.com/playlist?list=PLlzmd439B074hYEBYZ58mRbQ9QtpxPQ-w&si=THFEz_M_hc9D9O1E)  
 Step 3: Understand sensor and line follower theory.  
-Step $: Understand the line follower code and flash it.  
-Step 4: Download and install Arduino IDE - [How to install OpenPLC.](https://youtu.be/QcP2dZATJ8Q?si=qeS_o9lIJoEAKe8o)  
-Step 5: Familiarize with ladder language and OpenPLC environment - [OpenPLC with Arduino](https://youtu.be/d39Al4w1sL0?si=1dlleKx6HPrbqQ_a) - [Itroduction to Ladder.](https://youtu.be/ZRkj4nGty74?si=kONc2EcewdO-o01V)  
-Step 6: Understand container code and flash it.
+Step 4: Understand the line follower code and flash it.  
+Step 5: Download and install OpenPLC - [How to install OpenPLC.](https://youtu.be/QcP2dZATJ8Q?si=qeS_o9lIJoEAKe8o)  
+Step 6: Familiarize with ladder language and OpenPLC environment - [OpenPLC with Arduino](https://youtu.be/d39Al4w1sL0?si=1dlleKx6HPrbqQ_a) - [Introduction to Ladder.](https://youtu.be/ZRkj4nGty74?si=kONc2EcewdO-o01V)  
+Step 7: Understand container code and flash it.
 
 ### Arduino
 For the development of the robot, we used the line tracking module in order to make the robot advance. This module enables the robot to autonomously follow predefined paths by detecting and interpreting lines on the surface. The other component is the H-bridge, that allows us to change the polarity and give power to the motors in order to make the robot advance. It contains as well the main logic of the project for the functionality.
@@ -150,6 +150,15 @@ Regarding the functionality of this part,
 ### Desglose
 El proyecto está dividido en múltiples partes, ya que involucra programación en dos Arduinos separados. Uno está basado en C++ y el otro fue creado en OpenPLC como una introducción adicional a la Lógica de Escalera (LL) para la automatización. El programa de Arduino se creó como el núcleo para las funciones del robot, y LL se utilizó para crear la lógica de la unidad de almacenamiento. Además, contiene comunicación entre ambos sistemas para lograr la funcionalidad adecuada de los mecanismos de parada y almacenamiento.
 
+### Pasos
+Paso 1: Descarga e instala Arduino IDE - [Cómo insralar Arduino IDE.](https://youtu.be/2AZQfieHv9g?si=sSljWfEAx8T_d9DQ)  
+Paso 2: Familiarizarse con el lenguaje C++ y el entorno Arduino - [Aprende arduino para principiantes.](https://youtube.com/playlist?list=PLlzmd439B074hYEBYZ58mRbQ9QtpxPQ-w&si=THFEz_M_hc9D9O1E)  
+Paso 3: Entender el Sensor y la Teoría del Seguidor de Línea.  
+Paso 4: Entender el código del seguidor de línea y cargarlo.  
+Paso 5: Descarga e instala OpenPLC - [Cómo descargar OpenPLC.](https://youtu.be/QcP2dZATJ8Q?si=qeS_o9lIJoEAKe8o)  
+Paso 6: Familiarize with ladder language and OpenPLC environment - [OpenPLC con Arduino](https://youtu.be/d39Al4w1sL0?si=1dlleKx6HPrbqQ_a) - [Introducción a Ladder.](https://youtu.be/ZRkj4nGty74?si=kONc2EcewdO-o01V)  
+Paso 7: Entender el código del contenedor y cargarlo.
+
 ### Arduino
 Para el desarrollo del robot, utilizamos el módulo de seguimiento de línea para hacer que el robot avance. Este módulo permite que el robot siga de manera autónoma rutas predefinidas mediante la detección e interpretación de líneas en la superficie. El otro componente es el puente H, que nos permite cambiar la polaridad y suministrar energía a los motores para hacer que el robot avance. También contiene la lógica principal del proyecto para la funcionalidad.
 
@@ -162,14 +171,6 @@ En el caso de una superficie blanca, que tiene un alto valor de reflectancia, m�
 
 ![imagen](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/a6e6e39a-fc54-4fe0-ad05-ec1f87c9458f)  
 Diagrama de detección del sensor IR
-
-### Pasos
-Paso 1: 
-Paso 2: 
-Paso 3: 
-Paso $: 
-Paso 4: 
-Paso 5: 
 
 Aquí está el código que se utiliza para programar el robot:
 
