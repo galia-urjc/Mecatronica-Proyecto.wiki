@@ -18,4 +18,6 @@
 ![Conexión del funcionamiento de servo y la comunicación entre Arduinos](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20cmto_comun.png?raw=true)
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/gYIw2ESgAGd-magnificent-gaaris/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=M8Dmk23TiZi3u8n2WFRo1ddFtCLscTU0FjVxQnGWPn0)
 
+![Conexión módulo bluetooth](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Modulo%20bluetooth.png?raw=true)
+[Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/e9eMJDyaFZp-copy-of-conexion-bloetooht-hc-06/editel?sharecode=vHAd2JxI0L3qfXvfgNp_mHIVhIbHkh7i6-HZQ8TKLIs)
 ***
