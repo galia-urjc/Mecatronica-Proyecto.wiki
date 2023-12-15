@@ -15,7 +15,7 @@ The line follower module operates on the concept of reflectance value, which is 
 In the case of a white surface, which has a high reflectance value, more infrared light is bounced back to the photo diode, resulting in a stronger signal. Conversely, a black surface with a lower reflectance value absorbs more light, producing a weaker signal.
 
 ![image](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/a6e6e39a-fc54-4fe0-ad05-ec1f87c9458f)
-IR sensor detection diagram
+  IR sensor detection diagram
 
 Here is the code that is used to program the robot:
 ```c++
