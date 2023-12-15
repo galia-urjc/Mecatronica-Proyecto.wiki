@@ -114,13 +114,15 @@ En nuestro proceso de desarrollo en CAD, encontramos diseños de llantas en Grab
 
 ![Captura desde 2023-12-12 17-01-06](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/90d45b5e-74ec-4744-9e48-9792780aff79)
 
-También creamos espaciadores diseñados específicamente para dejar un espacio adecuado entre las bases. Esto fue para poner los motores dentro y arriba de la base dos poner los arduinos, la pila, el boton para encender, conexiones, la protección, la protoboard y el ultrasonico.
-
 ![Captura desde 2023-12-12 17-01-20](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/d9f0c78f-9483-478f-b27f-3a26aa1b4b12)
+
+También creamos espaciadores diseñados específicamente para dejar un espacio adecuado entre las bases. Esto fue para poner los motores dentro y arriba de la base dos poner los arduinos, la pila, el boton para encender, conexiones, la protección, la protoboard y el ultrasonico.
 
 ![Captura desde 2023-12-12 17-05-05](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/feded2db-b735-45a5-8c9f-0dbb84981773)
 
 ![Captura desde 2023-12-12 17-10-24](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/eee7a90b-cd26-4e6b-a58b-6f708b0c139c)
+
+Tambien, descargamos un sensor ultrasónico de GrabCAD, cuyo fin esta destinado para uso futuro pues en el programa actual, el sensor ultrasónico es complemento y estetica.
 
 ![Captura desde 2023-12-12 17-31-11](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/00e40148-de8b-4438-a593-894da4a0c613)
 
