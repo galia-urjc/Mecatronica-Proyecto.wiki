@@ -21,7 +21,9 @@ Para la realización de esta práctica, se utilizaron componentes fáciles de co
 
 Así como todo, antes de empezar con la práctica primero se necesita entender la teoría, por lo tanto, a continuación con ayuda de algunos videos entenderemos conceptos que ayudarán a poder modificar cualquier conexión en caso de necesitarlo o quererlo.
 
-
+[Arduino con servo](https://www.youtube.com/watch?v=R6lrBZLINrw)
+[Motores controlados con arduino y puente H ](https://www.youtube.com/watch?v=GPVC84D5ULw)
+[Módulo bluetooth](https://www.youtube.com/watch?v=Q4GD3B1-BiQ)
 
 
 
@@ -34,6 +36,6 @@ Así como todo, antes de empezar con la práctica primero se necesita entender l
 ![Conexión del funcionamiento de servo y la comunicación entre Arduinos](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20cmto_comun.png?raw=true)
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/gYIw2ESgAGd-magnificent-gaaris/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=M8Dmk23TiZi3u8n2WFRo1ddFtCLscTU0FjVxQnGWPn0)
 
-![Conexión módulo bluetooth](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Modulo%20bluetooth.png?raw=true)
+![Conexión módulo bluetooth](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20m%C3%B3dulo%20bluetooth.png?raw=true)
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/e9eMJDyaFZp-copy-of-conexion-bloetooht-hc-06/editel?sharecode=vHAd2JxI0L3qfXvfgNp_mHIVhIbHkh7i6-HZQ8TKLIs)
 ***
