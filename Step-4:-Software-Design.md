@@ -4,6 +4,15 @@
 ### Breakdown
 The project is divided in multiple parts, as it has programming on the two separate Arduinos. One is based on C++ and the other one was made in OpenPLC as a further introduction to Ladder Logic (LL) for automation. The Arduino program was created as the core for the functions of the robot and LL was used to create the logic for the storage unit. In addition, it contains communication between both systems in order to get the proper functionality of the stoppage and storage mechanisms.
 
+### Steps
+Step 1: Download and install Arduino IDE - [How to install Arduino IDE.](https://youtu.be/2AZQfieHv9g?si=sSljWfEAx8T_d9DQ)  
+Step 2: Familiarize with C++ language and Arduino environment - [Learn Arduino for begginers.](https://youtube.com/playlist?list=PLlzmd439B074hYEBYZ58mRbQ9QtpxPQ-w&si=THFEz_M_hc9D9O1E)  
+Step 3: Understand sensor and line follower theory.  
+Step $: Understand the line follower code and flash it.  
+Step 4: Download and install Arduino IDE - [How to install OpenPLC.](https://youtu.be/QcP2dZATJ8Q?si=qeS_o9lIJoEAKe8o)  
+Step 5: Familiarize with ladder language and OpenPLC environment - [OpenPLC with Arduino](https://youtu.be/d39Al4w1sL0?si=1dlleKx6HPrbqQ_a) - [Itroduction to Ladder.](https://youtu.be/ZRkj4nGty74?si=kONc2EcewdO-o01V)  
+Step 6: Understand container code and flash it.
+
 ### Arduino
 For the development of the robot, we used the line tracking module in order to make the robot advance. This module enables the robot to autonomously follow predefined paths by detecting and interpreting lines on the surface. The other component is the H-bridge, that allows us to change the polarity and give power to the motors in order to make the robot advance. It contains as well the main logic of the project for the functionality.
 
@@ -16,14 +25,6 @@ In the case of a white surface, which has a high reflectance value, more infrare
 
 ![image](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/a6e6e39a-fc54-4fe0-ad05-ec1f87c9458f)  
 IR sensor detection diagram
-
-### Steps
-Step 1: 
-Step 2: 
-Step 3: 
-Step $: 
-Step 4: 
-Step 5: 
 
 Here is the code that is used to program the robot:
 ```c++
