@@ -122,11 +122,13 @@ También creamos espaciadores diseñados específicamente para dejar un espacio 
 
 ![Captura desde 2023-12-12 17-10-24](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/eee7a90b-cd26-4e6b-a58b-6f708b0c139c)
 
-Tambien, descargamos un sensor ultrasónico de GrabCAD, cuyo fin esta destinado para uso futuro pues en el programa actual, el sensor ultrasónico es complemento y estetica.
+Igualmente, descargamos un sensor ultrasónico de GrabCAD, cuyo fin esta destinado para uso futuro pues en el programa actual, el sensor ultrasónico es complemento y estetica.
 
 ![Captura desde 2023-12-12 17-31-11](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/00e40148-de8b-4438-a593-894da4a0c613)
 
 ![Captura desde 2023-12-12 17-33-10](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/5099f75e-4992-45cf-9070-c7f59c3ce43f)
+
+Ya que terminamos todas las piezas, las ensamblamos utilizando A2 plus en FreeCAD. El modelo final se completó sin problemas en cuanto a medidas, ya que estas se realizaron con detenimiento y precisión. El ensamblaje se llevó a cabo sin dificultades, gracias al cuidadoso proceso de medición y diseño que realizamos previamente además de la practica con ensambles de la llanta con el motor y el techo que fue la union de 3 rectangulos con inclinación.
 
 ![Captura desde 2023-12-13 13-17-27](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/9cb4ac18-9522-4826-9a97-0bcf3551491a)
 
@@ -137,9 +139,27 @@ Tambien, descargamos un sensor ultrasónico de GrabCAD, cuyo fin esta destinado 
 
 ![Captura desde 2023-12-13 13-15-29](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/28479de4-dd3c-4b26-bf3b-d61fbfe63d60)
 
+El CAD final se presenta de esta manera con el propósito de establecer medidas precisas. La etapa previa a la fabricación física, ya sea mediante un prototipo u otro medio, evita errores de medida, ahorra tiempo y reduce la posibilidad de desperdiciar material. Te recomendamos revisarlo antes de iniciar la producción física.
+
 ![Captura desde 2023-12-13 13-14-43](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765270/e0ec6773-802a-42ae-95e8-43b0158f9664)
 
+Para el proyecto utilizamos carton por tiempo y presupuesto excepto para las bases ya que necesitabamos algo más solido utilizamos corte laser en acrilico para las bases sin embargo si deseas evitar el uso de cartón, puedes optar por corte laser igual  o impresión en 3D, tal como se detalla en la sección de planos acontinuación.
 
+Por otro lado si deseas crear tu propio CAD desde cero, te proporcionamos un video tutorial para instalar y utilizar FreeCAD que es un software libre y gratuito.
+
+Link de video para intalar y aprender todo de FreeCad desde cero: 
+
+https://youtu.be/OLFoiyUUlog
+
+https://youtu.be/wG87GRacQcI
+
+https://youtu.be/U0rO1oU4Akg
+
+Con los videos dados podrás aprenderas todo lo necesario para construir tu propio modelo.
+
+También te proporcionamos nuestras piezas y el CAD ensamblado para tu referencia si prefieres utilizarlos.
+
+Link de nuestros piezas y ensamblado: 
 
 ***
 
