@@ -139,9 +139,9 @@ The previous code is divided in 6 core components and features:
   If the left sensor (LT_L) detects the line, the robot turns left.
 
 ### OpenPLC
-AQUI DICE GALIA COMO SE PROGRAMA
+Regarding the functionality of this part, we use LL to create the logic and program the container from the car and to create the added learning functionality.
 
-Regarding the functionality of this part, 
+AQUI DICE GALIA COMO SE PROGRAMA
 
 ******
 ### Español
@@ -292,8 +292,8 @@ El código anterior se divide en 6 componentes principales y características:
    Si el sensor izquierdo (LT_L) detecta la línea, el robot gira a la izquierda.
 
 ### OpenPLC
-AQUI DICE GALIA COMO SE PROGRAMA
+En cuanto a la funcionalidad de esta parte, utilizamos LL para crear la lógica y programar el contenedor desde el carro, así como para desarrollar la funcionalidad de aprendizaje adicional.
 
-Regarding the functionality of this part, 
+AQUI DICE GALIA COMO SE PROGRAMA
 
 ***
