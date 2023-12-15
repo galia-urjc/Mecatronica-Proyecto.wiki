@@ -1,1 +1,3 @@
-Welcome to the Mecatronica-Proyecto wiki!
+Manual para realizar el juguetruckbot
+
+User Manual for juguetruckbot
