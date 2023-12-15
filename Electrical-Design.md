@@ -11,7 +11,7 @@ Las conexiones eléctricas son vitales para el suministro de energía, la transm
 
 Así como todo, antes de empezar con la práctica primero se necesita entender la teoría, por lo tanto, a continuación entenderemos algunos conceptos que ayudarán a poder modificar cualquier conexión en caso de necesitarlo o quererlo.
 
-##Componentes electrónicos utilizados:
+## Componentes electrónicos utilizados:
 * Arduino:Arduino es una plataforma de prototipado electrónico con una placa basada en un microcontrolador y un entorno de desarrollo de código abierto. Permite la programación de los pines para diversas funciones como entrada, salida, PWM, etc.
 
 *Servo: Un servo es un dispositivo electromecánico que utiliza un motor controlado electrónicamente para realizar movimientos precisos en respuesta a señales de control. Los servos son comúnmente utilizados en proyectos de mecatrónica y robótica para controlar un brazo, una hélice, etc. Un servo tiene tres cables: Voltaje (VCC), Tierra(GND), y señal de control (OUT). El pin de salida se conecta a pines PWM (modulación de ancho de pulso).
