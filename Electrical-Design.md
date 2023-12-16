@@ -32,11 +32,11 @@ For modifications and testing, the file is provided in the link below.
 
 [Access the file by clicking here](https://www.tinkercad.com/things/0oRqm4s6P3H-motores/editel?returnTo=%2Fdashboard&sharecode=NqH2FVQGLA_kbCOCKyKJ_2AiZI9S5n_lnjSjChBaazU)
 
-## Step 2: Connection of the Rear Compartment and Sensors (Boat)
+## Step 2: Connection of the Rear Compartment and Sensors (Compartment)
 
-For the connections in this section, they will be made according to the established programming scheme. In this scheme, both output and input pins are defined. In this context, it is observed that the servo signal is connected to pin 11 of the Arduino, selected for its availability and PWM signal capability. This servo will operate to open and close the boat. The outputs of the two infrared sensors are linked to pins 3 and 6, as they are digital inputs and are available. It is imperative to remember that each component must receive the correct power supply (voltage and ground). In this case, the sensors are powered with 3.3V, while the servo requires 5V.
+For the connections in this section, they will be made according to the established programming scheme. In this scheme, both output and input pins are defined. In this context, it is observed that the servo signal is connected to pin 11 of the Arduino, selected for its availability and PWM signal capability. This servo will operate to open and close the compartment. The outputs of the two infrared sensors are linked to pins 3 and 6, as they are digital inputs and are available. It is imperative to remember that each component must receive the correct power supply (voltage and ground). In this case, the sensors are powered with 3.3V, while the servo requires 5V.
 
-The image shows two Arduinos; one is dedicated to the boat's operation, while the second hosts all the car's programming. To integrate these mechanisms and achieve efficient coordination, a connection is established between both Arduinos using the yellow cable shown in the image. This link facilitates communication between the devices, allowing the necessary synchronization and collaboration for the correct joint operation of the boat and the car.
+The image shows two Arduinos; one is dedicated to the compartment's operation, while the second hosts all the car's programming. To integrate these mechanisms and achieve efficient coordination, a connection is established between both Arduinos using the yellow cable shown in the image. This link facilitates communication between the devices, allowing the necessary synchronization and collaboration for the correct joint operation of the compartment and the car.
 
 ![Connection of servo operation and communication between Arduinos](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20cmto_comun.png?raw=true)
 
