@@ -141,7 +141,15 @@ The previous code is divided in 6 core components and features:
 ### OpenPLC
 Regarding the functionality of this part, we use LL to create the logic and program the container from the car and to create the added learning functionality.
 
-AQUI DICE GALIA COMO SE PROGRAMA
+To begin programming, it is necessary to establish both outputs and inputs. The setup for this is shown in the table below.
+![Inputs and Outputs Table](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Entradas_salidas%20open%20PLC.jpeg?raw=true)
+
+Once the pins are set, programming begins. In the first line, the program involves the movement of a servo. The SET block allows accepting a value as the initial condition (20000), and upon detecting a change in the condition section, in this case, the detection of a sensor0, it switches to another predetermined value (65000). It is at this point that the servo rotates upon receiving the PWM signal.
+
+The second line simply represents a signal that activates upon detecting sensor1. This signal serves as communication between Arduinos.
+
+![Programming in LL](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Programaci%C3%B3n%20LL%20compartimeinto.jpeg?raw=true)
+
 
 ******
 ### Español
@@ -294,6 +302,12 @@ El código anterior se divide en 6 componentes principales y características:
 ### OpenPLC
 En cuanto a la funcionalidad de esta parte, utilizamos LL para crear la lógica y programar el contenedor del carro, así como para desarrollar la funcionalidad de aprendizaje adicional.
 
-AQUI DICE GALIA COMO SE PROGRAMA
+Para comenzar la programación, es necesario establecer tanto las salidas como las entradas. A continuación, se muestra este establecimiento en la tabla de abajo.
+![Tabla de entradas y salidas](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Entradas_salidas%20open%20PLC.jpeg?raw=true)
 
+Una vez teniendo pines establecidos, se empieza a programar, en la primera línea el programa consiste en el movimeinto de un servo, el bloque SET permite aceptar un valor como condición inicial (20000) y al detectar un cambio en el apartado de cambio de condición, en este caso la detección de un sensor0, cambia a otro valor establecido (65000), en este cambio es cuando el servo gira al recibir la señal PWM.
+
+La segunda línea representa simplemente una señal que se activa al detectar el sensor1, es la señal de comunicación entre arduinos.
+
+![Programación en LL](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Programaci%C3%B3n%20LL%20compartimeinto.jpeg?raw=true)
 ***
