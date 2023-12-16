@@ -28,7 +28,23 @@ This idea was translated into a concept model for a mobile robot that had the me
 ### Español
 # Paso 0: Introducción
 ***
+## Primeros Pasos
+Para evitar mencionar nombres reales, se utilizarán nombres genéricos para el contexto. Cabe destacar que Mónica es un nombre ficticio (con una historia real).
+La idea proviene de la sobrina pequeña de Mónica, quien solía jugar con todos sus juguetes cuando la visitaba. Su sobrina tenía una curiosidad insaciable y un entusiasmo inigualable para explorar su entorno, especialmente cuando se trataba de sus juguetes. La primera vez que visitó la casa de Mónica, fue una vista encantadora. Juguetes de todas formas y colores estaban dispersos por la sala mientras participaba en un juego imaginativo. Las muñecas tenían fiestas de té, los carros de juguete corrían por el suelo y los bloques de construcción se apilaban en torres precarias. Mónica no pudo evitar sonreír ante la inocencia y creatividad que llenaba la habitación. Sin embargo, a medida que las visitas se acumulaban una tras otra, después de las sesiones de juego inevitablemente quedaba un encantador pero caótico desorden en cada rincón por donde había pasado. A pesar del desorden, Mónica no podía reprender a su sobrina y esto tuvo efecto a medida que creció y causaba aún más caos. Surgió la pregunta, ¿cómo puede alguien aprender los valores del orden y la organización mientras se divierte causando caos primero? Así surgió la idea de crear un robot capaz de enseñar a los niños a mantenerse organizados y divertirse al mismo tiempo.
 
+## Tormenta de Ideas
+* Juguete autolimpiante
+  * Esta idea fue la primera que tuvimos y rápidamente nos dimos cuenta de que sería imposible debido a las limitaciones de tiempo que teníamos para realizar el proyecto.
+* Asistente de limpieza automático
+  * Esta idea también era bastante ambiciosa, por lo tanto, la descartamos rápidamente al simplificarla.
+* Depósito automático de juguetes
+  * Esta era una idea que estábamos a punto de hacer debido a sus usos, no solo para juguetes, sino como un robot de servicio en general, aunque la descartamos por ser demasiado ambiciosa.
+* Juguetes que se organizan solos
+  * Esta idea fue un cambio de enfoque, aunque no era escalable, ya que cada juguete tendría que tener esta característica, lo que nos llevó a descartar la idea.
+* Un juego para organizar juguetes
+  * Esta idea surgió en parte como algo que estábamos discutiendo para los proyectos escolares que queríamos tener, queríamos aprender divirtiéndonos. Esto llevó al concepto de tener el proceso de aprendizaje de dos grupos de edad. Niños pequeños con la necesidad de aprender organización y como una introducción a la ingeniería. También cubría la introducción a la robótica con la programación y construcción del robot.
 
+## Desarrollo Adicional
+Esta idea se tradujo en un modelo conceptual para un robot móvil que tenía el mecanismo para llevar juguetes en la espalda, capaz de abrirse por sí mismo para almacenar todos los juguetes. Además, el robot sería capaz de circular por la habitación para crear una experiencia de juego atractiva e interactiva para los niños. Avanzando en el concepto de fusionar la diversión con la educación, el robot está diseñado para enseñar conceptos robóticos tanto en la construcción como en la comprensión de la robótica. Además, el robot está equipado con elementos interactivos que involucran a los niños en un entorno de aprendizaje dinámico. A través de sus capacidades de circulación por la habitación, el robot transforma el tiempo de juego en una aventura educativa inmersiva, estimulando la curiosidad y la creatividad. El mecanismo de apertura automática en su espalda no solo facilita el almacenamiento de juguetes, sino que también muestra una aplicación práctica de los principios de ingeniería.
 
 ***
