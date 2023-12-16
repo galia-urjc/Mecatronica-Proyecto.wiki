@@ -71,4 +71,7 @@ La utilidad del módulo Bluetooth se refleja en su capacidad para simplificar la
 Para modificaciones y pruebas se deja el archivo en el link de abajo
 
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/e9eMJDyaFZp-copy-of-conexion-bloetooht-hc-06/editel?sharecode=vHAd2JxI0L3qfXvfgNp_mHIVhIbHkh7i6-HZQ8TKLIs)
+
+**¡FELICIDADES, HAZ TERMINADO DE REALIZAR LA CONEXIÓN ELÉCTRICA, AHORA ESTAS LISTO PARA EL SIGUIENTE PASO.
+SUERTE, DISFRÚTALO!**
 ***
