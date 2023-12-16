@@ -1,5 +1,5 @@
 ### English
-# Electrical Design
+# Step 2: Electrical Design
 ***
 Electrical connections are crucial for power supply, data transmission, and interconnection among electronic components, motors, and sensors. They facilitate data communication to and from the control system, enable precise control of motors and actuators, and allow electromechanical integration by efficiently connecting mechanical and electronic components. Thoughtful design of electrical connections also helps prevent electromagnetic interference and noise that could affect system performance, ensuring robust and efficient operation of the mechatronic project.
 
@@ -70,7 +70,7 @@ For modifications and testing, the file is provided in the link below.
 ***
 ******
 ### Español
-# Diseño Eléctrico
+# Paso 2: Diseño Eléctrico
 ***
 Las conexiones eléctricas son vitales para el suministro de energía, la transmisión de datos y la interconexión entre componentes electrónicos, motores y sensores. Facilitan la comunicación de datos desde y hacia el sistema de control, permiten el control preciso de motores y actuadores, y posibilitan la integración electromecánica al conectar eficientemente componentes mecánicos y electrónicos. Un diseño cuidadoso de las conexiones eléctricas también ayuda a evitar interferencias electromagnéticas y ruido que podrían afectar el rendimiento del sistema, garantizando así un funcionamiento robusto y eficiente del proyecto mecatrónico.
 
