@@ -1,5 +1,5 @@
 ### English
-# Mechanical Design
+# Step 3: Mechanical Design
 ***
 In the mechanical design process, we created full-scale blueprints of the robot's base and parts, along with detailed designs for manufacturing the pieces. As we progressed, we identified critical details for the robot's fabrication, such as material selection and the time needed for laser cutting or 3D printing.
 
@@ -160,7 +160,7 @@ Link to our parts and assembly:
 
 ******
 ### Español
-# Diseño Mecánico
+# Paso 3: Diseño Mecánico
 ***
 En el proceso de diseño mecánico, creamos planos a escala real de la base y las partes del robot, así como diseños detallados para fabricar las piezas. A medida que progresábamos, identificamos detalles críticos para la elaboración del robot, como la selección de materiales y el tiempo necesario para el corte láser o la impresión 3D.
 
