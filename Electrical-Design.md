@@ -20,11 +20,11 @@ Para la realización de esta práctica, se utilizaron componentes fáciles de co
 
 Así como todo, antes de empezar con la práctica primero se necesita entender la teoría, por lo tanto, a continuación con ayuda de algunos videos entenderemos conceptos que ayudarán a poder modificar cualquier conexión en caso de necesitarlo o quererlo.
 
->>[Arduino con servo](https://www.youtube.com/watch?v=R6lrBZLINrw)
+[Arduino con servo](https://www.youtube.com/watch?v=R6lrBZLINrw)
 
->>[Motores controlados con arduino y puente H ](https://www.youtube.com/watch?v=GPVC84D5ULw)
+[Motores controlados con arduino y puente H ](https://www.youtube.com/watch?v=GPVC84D5ULw)
 
->>[Módulo bluetooth](https://www.youtube.com/watch?v=Q4GD3B1-BiQ)
+[Módulo bluetooth](https://www.youtube.com/watch?v=Q4GD3B1-BiQ)
 
 Una vez entendiendo un poco de conocimientos sobre los componentes y su funcionamiento se empiezan a armar el circuito.
 
