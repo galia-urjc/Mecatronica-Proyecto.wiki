@@ -30,8 +30,7 @@ Una vez entendiendo un poco de conocimientos sobre los componentes y su funciona
 
 ## Paso 1: Conexión de los motores 
 
-Para poder realizar la conexión de los motores se necesita un puente H, con este componente se puede lograr que los motores puedan girar en sentido contrario y así conseguir la reversa del carro.
-El punete H utilizado y ensamblado es el L298N, este puente ya está adaptado para únicamnete conectar tanto voltaje como tierra de cada motor, en caso de no encontrar ese puente H específicamente, se puede realizar con uno mucho más comercial como es el L293D que tiene el mismo funcionamiento pero con la diferencia de la conexión, a continuación se muestra como realizar dicha conexión en el siguiente gif
+Para realizar la conexión de los motores, es esencial contar con un puente H, ya que este componente permite que los motores giren en sentido contrario, posibilitando así la marcha atrás del carro. El puente H seleccionado y ensamblado para este propósito es el L298N. Este puente está diseñado para simplificar la conexión de voltaje y tierra de cada motor. En caso de no disponer del L298N, se puede optar por una alternativa más común, como el L293D, que cumple la misma función con diferencias mínimas en la disposición de las conexiones. A continuación, se presenta un gif que ilustra cómo realizar dicha conexión.
 
 ![Circuito de conexión de motores](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20motores.gif?raw=true)
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/0oRqm4s6P3H-motores/editel?returnTo=%2Fdashboard&sharecode=NqH2FVQGLA_kbCOCKyKJ_2AiZI9S5n_lnjSjChBaazU "Circuito de conexión de motores con puente H")
