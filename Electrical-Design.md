@@ -34,20 +34,23 @@ Para realizar la conexión de los motores, es esencial contar con un puente H, y
 
 ![Circuito de conexión de motores](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20motores.gif?raw=true)
 
-Conexion de motores DC con puente H
-
-
 Para modificaciones y pruebas se deja el archivo en el link de abajo
+
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/0oRqm4s6P3H-motores/editel?returnTo=%2Fdashboard&sharecode=NqH2FVQGLA_kbCOCKyKJ_2AiZI9S5n_lnjSjChBaazU)
 
+## Paso 2: Conexión del compartimiento trasero y sensores(bote)
+Para las conexiones en esta sección, se realizarán de acuerdo con el esquema de programación establecido. En dicho esquema se definen tanto los pines de salida como los de entrada. En este contexto, se observa que la señal del servo se conecta al pin 11 del Arduino, seleccionado por su disponibilidad y capacidad de señal PWM. Este servo operará para abrir y cerrar el bote. Las salidas de los dos sensores infrarrojos se vinculan a los pines 3 y 6, ya que son entradas digitales y se encuentran disponibles. Es imperativo recordar que cada componente debe recibir la alimentación adecuada (voltaje y tierra). En este caso, los sensores se alimentan con 3.3V, mientras que el servo requiere 5V.
 
+En la imagen se aprecian dos Arduinos; uno de ellos se destina al funcionamiento del bote, mientras que el segundo aloja toda la programación del carro. Para integrar estos mecanismos y lograr una coordinación eficiente, se establece una conexión entre ambos Arduinos mediante el cable amarillo que se puede apreciar en la imagen. Este enlace facilita la comunicación entre los dispositivos, permitiendo la sincronización y colaboración necesarias para el correcto funcionamiento conjunto del bote y del carro.
+
+![Conexión del funcionamiento de servo y la comunicación entre Arduinos](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20cmto_comun.png?raw=true)
+[Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/gYIw2ESgAGd-magnificent-gaaris/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=M8Dmk23TiZi3u8n2WFRo1ddFtCLscTU0FjVxQnGWPn0)
 
 
 ![Servo que se encuentra en la parte de arriba del robot (cabeza)](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Servo_ultras%C3%B3nico.png?raw=true)
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/4YPPUqaEThx-tremendous-gaaris-allis/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=4itRjPYl61w76xyEhKTsKvEAfeCglNNBd91AV7KZcS0)
 
-![Conexión del funcionamiento de servo y la comunicación entre Arduinos](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20cmto_comun.png?raw=true)
-[Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/gYIw2ESgAGd-magnificent-gaaris/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=M8Dmk23TiZi3u8n2WFRo1ddFtCLscTU0FjVxQnGWPn0)
+
 
 ![Conexión módulo bluetooth](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20m%C3%B3dulo%20bluetooth.png?raw=true)
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/e9eMJDyaFZp-copy-of-conexion-bloetooht-hc-06/editel?sharecode=vHAd2JxI0L3qfXvfgNp_mHIVhIbHkh7i6-HZQ8TKLIs)
