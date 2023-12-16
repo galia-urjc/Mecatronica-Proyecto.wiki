@@ -1,8 +1,6 @@
 ### English
 # Electrical Design
 ***
-# Electrical Design
-***
 Electrical connections are crucial for power supply, data transmission, and interconnection among electronic components, motors, and sensors. They facilitate data communication to and from the control system, enable precise control of motors and actuators, and allow electromechanical integration by efficiently connecting mechanical and electronic components. Thoughtful design of electrical connections also helps prevent electromagnetic interference and noise that could affect system performance, ensuring robust and efficient operation of the mechatronic project.
 
 For the execution of this practice, easily obtainable and user-friendly components were employed, as listed below:
