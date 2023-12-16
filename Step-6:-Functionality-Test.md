@@ -1,7 +1,25 @@
 ### English
 # Step 6: Functionality Test
 ***
-FINAL CAD
+In this section, there will be the evidence of all of the results in video format.
+
+### Final CAD
+
+
+### Test 1
+
+
+### Test 2
+
+
+### Test 3
+
+
+### Test 4
+
+
+### Test 5
+
 
 ******
 ### Español
