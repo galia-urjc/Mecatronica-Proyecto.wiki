@@ -67,9 +67,7 @@ For modifications and testing, the file is provided in the link below.
 [Access the file by clicking here](https://www.tinkercad.com/things/e9eMJDyaFZp-copy-of-conexion-bloetooht-hc-06/editel?sharecode=vHAd2JxI0L3qfXvfgNp_mHIVhIbHkh7i6-HZQ8TKLIs)
 
 **CONGRATULATIONS, YOU HAVE FINISHED THE ELECTRICAL CONNECTION. NOW YOU ARE READY FOR THE NEXT STEP. GOOD LUCK, EN
-
 ***
-
 ******
 ### Español
 # Diseño Eléctrico
