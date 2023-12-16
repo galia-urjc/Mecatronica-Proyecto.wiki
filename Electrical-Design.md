@@ -20,22 +20,22 @@ Para la realización de esta práctica, se utilizaron componentes fáciles de co
 
 Así como todo, antes de empezar con la práctica primero se necesita entender la teoría, por lo tanto, a continuación con ayuda de algunos videos entenderemos conceptos que ayudarán a poder modificar cualquier conexión en caso de necesitarlo o quererlo.
 
->> [Arduino con servo](https://www.youtube.com/watch?v=R6lrBZLINrw)
+>>[Arduino con servo](https://www.youtube.com/watch?v=R6lrBZLINrw)
 
->> [Motores controlados con arduino y puente H ](https://www.youtube.com/watch?v=GPVC84D5ULw)
+>>[Motores controlados con arduino y puente H ](https://www.youtube.com/watch?v=GPVC84D5ULw)
 
->> [Módulo bluetooth](https://www.youtube.com/watch?v=Q4GD3B1-BiQ)
+>>[Módulo bluetooth](https://www.youtube.com/watch?v=Q4GD3B1-BiQ)
 
 Una vez entendiendo un poco de conocimientos sobre los componentes y su funcionamiento se empiezan a armar el circuito.
 
 ## Paso 1: Conexión de los motores 
 
-Para la conexión de los motores se conectan directamente en un puente H, esto para lograr que los motores puedan girar en sentido contrario y lograr la reversa del carro.
-El punete H utilizado y ensamblado es el L298N, este puente ya está adaptado para únicamnete conectar tanto voltaje como tierra de cada motor.
-En caso de no encontrar ese puente H específicamente, se puede realizar con uno mucho más comercial como es el L293D que tiene el mismo funcionamiento y se muestra como realizar la conexión en la siguiente imagen.
+Para poder realizar la conexión de los motores se necesita un puente H, con este componente se puede lograr que los motores puedan girar en sentido contrario y así conseguir la reversa del carro.
+El punete H utilizado y ensamblado es el L298N, este puente ya está adaptado para únicamnete conectar tanto voltaje como tierra de cada motor, en caso de no encontrar ese puente H específicamente, se puede realizar con uno mucho más comercial como es el L293D que tiene el mismo funcionamiento pero con la diferencia de la conexión, a continuación se muestra como realizar dicha conexión en el siguiente gif
 
 ![Circuito de conexión de motores](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20motores.gif?raw=true)
-[Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/0oRqm4s6P3H-motores/editel?returnTo=%2Fdashboard&sharecode=NqH2FVQGLA_kbCOCKyKJ_2AiZI9S5n_lnjSjChBaazU)
+[Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/0oRqm4s6P3H-motores/editel?returnTo=%2Fdashboard&sharecode=NqH2FVQGLA_kbCOCKyKJ_2AiZI9S5n_lnjSjChBaazU "Circuito de conexión de motores con puente H")
+
 
 ![Servo que se encuentra en la parte de arriba del robot (cabeza)](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Servo_ultras%C3%B3nico.png?raw=true)
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/4YPPUqaEThx-tremendous-gaaris-allis/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=4itRjPYl61w76xyEhKTsKvEAfeCglNNBd91AV7KZcS0)
