@@ -1,5 +1,5 @@
 ### English
-# Introduction
+# Step 0: Introduction
 ***
 ### First Steps
 To avoid the mention of names, there will be generic names for the background. Noting that Monica is a fictional name (with a true story).
@@ -26,7 +26,7 @@ This idea was translated into a concept model for a mobile robot that had the me
 
 ******
 ### Español
-# Introducción
+# Paso 0: Introducción
 ***
 
 
