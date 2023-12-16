@@ -49,12 +49,26 @@ Para modificaciones y pruebas se deja el archivo en el link de abajo
 
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/gYIw2ESgAGd-magnificent-gaaris/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=M8Dmk23TiZi3u8n2WFRo1ddFtCLscTU0FjVxQnGWPn0)
 
-## Paso 3: Ojos del carro (servo en la parte de arriba)
+## Paso 3 (Opcional): Ojos del carro (servo en la parte de arriba)
+
+Este aparato tiene muchas formas de ser útil. El sensor ultrasónico, que mide distancias sin tocar nada usando ondas de sonido, puede ser como los ojos de un juguete y por lo tanto más atractivo para un niño. Aunque aquí no lo usamos al igual que el servo (una especie de motor), puedes conectarlos si quieres o si se requiere. En una foto se muestra como hacer las conexiones por si decides añadirlos más adelante al proyecto.
+
 ![Servo que se encuentra en la parte de arriba del robot (cabeza)](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Servo_ultras%C3%B3nico.png?raw=true)
+
+Para modificaciones y pruebas se deja el archivo en el link de abajo
+
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/4YPPUqaEThx-tremendous-gaaris-allis/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=4itRjPYl61w76xyEhKTsKvEAfeCglNNBd91AV7KZcS0)
 
 
+## Paso 4 (Opcional): Conexión módulo bluetooth
+
+Un módulo Bluetooth es un dispositivo que desempeña un papel esencial en el ámbito de la comunicación inalámbrica entre dispositivos electrónicos. Este componente es particularmente útil en aplicaciones prácticas, como el control remoto de un carro desde un teléfono móvil.
+
+La utilidad del módulo Bluetooth se refleja en su capacidad para simplificar la experiencia del usuario. Al conectar el módulo al carro, se establece una comunicación inalámbrica que permite al usuario ejercer control desde su teléfono móvil. El proceso es intuitivo y fácil de usar; basta con asegurar una conexión estable entre los dispositivos. Para ilustrar este proceso, se proporciona un ejemplo que demuestra cómo encender el módulo, destacando la accesibilidad y simplicidad que caracterizan a esta tecnología.
 
 ![Conexión módulo bluetooth](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20m%C3%B3dulo%20bluetooth.png?raw=true)
+
+Para modificaciones y pruebas se deja el archivo en el link de abajo
+
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/e9eMJDyaFZp-copy-of-conexion-bloetooht-hc-06/editel?sharecode=vHAd2JxI0L3qfXvfgNp_mHIVhIbHkh7i6-HZQ8TKLIs)
 ***
