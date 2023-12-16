@@ -44,9 +44,12 @@ Para las conexiones en esta sección, se realizarán de acuerdo con el esquema d
 En la imagen se aprecian dos Arduinos; uno de ellos se destina al funcionamiento del bote, mientras que el segundo aloja toda la programación del carro. Para integrar estos mecanismos y lograr una coordinación eficiente, se establece una conexión entre ambos Arduinos mediante el cable amarillo que se puede apreciar en la imagen. Este enlace facilita la comunicación entre los dispositivos, permitiendo la sincronización y colaboración necesarias para el correcto funcionamiento conjunto del bote y del carro.
 
 ![Conexión del funcionamiento de servo y la comunicación entre Arduinos](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Conexi%C3%B3n%20cmto_comun.png?raw=true)
+
+Para modificaciones y pruebas se deja el archivo en el link de abajo
+
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/gYIw2ESgAGd-magnificent-gaaris/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=M8Dmk23TiZi3u8n2WFRo1ddFtCLscTU0FjVxQnGWPn0)
 
-
+## Paso 3: Ojos del carro (servo en la parte de arriba)
 ![Servo que se encuentra en la parte de arriba del robot (cabeza)](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Servo_ultras%C3%B3nico.png?raw=true)
 [Puedes acceder al archivo haciendo click aquí](https://www.tinkercad.com/things/4YPPUqaEThx-tremendous-gaaris-allis/editel?returnTo=%2Fdashboard%3Ftype%3Dcircuits%26collection%3Ddesigns&sharecode=4itRjPYl61w76xyEhKTsKvEAfeCglNNBd91AV7KZcS0)
 
