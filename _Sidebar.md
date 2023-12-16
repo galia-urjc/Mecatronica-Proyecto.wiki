@@ -15,8 +15,8 @@
   - [Desarrollo Adicional](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#desarrollo-adicional)
 
 # [Step 1: Materials](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-1:-Materials)
-- ### [English](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-1:-Materials)
-- ### [Español](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Paso-1:-Materiales)
+- ### [English](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-1:-Materials#step-1-materials)
+- ### [Español](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-1:-Materials#paso-1-materiales)
 
 # [Step 2: Electrical Design](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-2:-Electrical-Design)
 - ### [English](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-2:-Electrical-Design)
