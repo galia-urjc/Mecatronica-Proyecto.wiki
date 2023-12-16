@@ -1,5 +1,5 @@
 ### English
-# Step 4: Software Design
+# Step 5: Software Design
 ***
 ### Breakdown
 The project is divided in multiple parts, as it has programming on the two separate Arduinos. One is based on C++ and the other one was made in OpenPLC as a further introduction to Ladder Logic (LL) for automation. The Arduino program was created as the core for the functions of the robot and LL was used to create the logic for the storage unit. In addition, it contains communication between both systems in order to get the proper functionality of the stoppage and storage mechanisms.
@@ -153,7 +153,7 @@ The second line simply represents a signal that activates upon detecting sensor1
 
 ******
 ### Español
-# Paso 4: Diseño Software
+# Paso 5: Diseño Software
 ***
 ### Desglose
 El proyecto está dividido en múltiples partes, ya que involucra programación en dos Arduinos separados. Uno está basado en C++ y el otro fue creado en OpenPLC como una introducción adicional a la Lógica de Escalera (LL) para la automatización. El programa de Arduino se creó como el núcleo para las funciones del robot, y LL se utilizó para crear la lógica de la unidad de almacenamiento. Además, contiene comunicación entre ambos sistemas para lograr la funcionalidad adecuada de los mecanismos de parada y almacenamiento.
