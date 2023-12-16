@@ -1,5 +1,5 @@
 ### English
-# Step 5: Next Steps
+# Step 6: Next Steps
 ***
 As we carried on with the project, we realized that there were many ideas that can be implemented as next steps to the project in order to have further its development. Some of the improvements are going to be listed below:
 
@@ -21,7 +21,7 @@ By adding a camera to the robot, you can program an object detector and make the
 ***
 ***
 ### Español
-# Paso 5: Próximos Pasos
+# Paso 6: Próximos Pasos
 
 A medida que avanzamos con el proyecto, nos dimos cuenta de que había muchas ideas que se pueden implementar como siguientes pasos para el proyecto con el fin de avanzar en su desarrollo. Algunas de las mejoras se enumerarán a continuación:
 
