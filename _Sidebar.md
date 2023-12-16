@@ -3,7 +3,6 @@
 
 # [Step 0: Introduction](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction)
 - ### [English](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#english)
-  - [Step 0: Introduction](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#step-0-introduction)
   - [Summary](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#summary)
   - [Objective](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#objective)
   - [Vision Statement](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#vision-statement)
@@ -12,7 +11,6 @@
   - [Further Development](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#further-development)
   - [Concept Model](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#concept-model)
 - ### [Español](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#espa%C3%B1ol)
-  - [Paso 0: Introducción](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#paso-0-introducci%C3%B3n)
   - [Resumen](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#resumen)
   - [Objetivo](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#objetivo)
   - [Declaración de Visión](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-0:-Introduction#declaraci%C3%B3n-de-visi%C3%B3n)
