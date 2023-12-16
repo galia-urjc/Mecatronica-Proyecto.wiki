@@ -6,7 +6,7 @@
 |----------|----------|----------|-------------|-------|
 | 2 | Arduino Uno | 24 EUR | Micro-controller board | ![image](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/3d76734b-47fa-4ab6-a3a4-21d6540e1fb8) |
 | 1 | L298N H-Bridge | 3 EUR | Double motor controller | ![image](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/4413e3ef-d9b3-4d35-b499-b112d56fb6c8) |
-| 1 | IO Expansion Board | 5 EUR | Additional ports |  |
+| 1 | IO Expansion Board | 5 EUR | Additional ports | ![image](https://github.com/galia-urjc/Mecatronica-Proyecto/assets/145765257/dc0b9a55-3916-459e-a5eb-09bb3ea79497) |
 | 1 | Ultrasonic Sensor | 6 EUR | Distance measurement |  |
 | 1 | Line Tracking Module | 6 EUR | Path follower |  |
 | 1 | Bluetooth Module HC-06 | 7 EUR | Communication method |  |
