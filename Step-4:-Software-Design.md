@@ -144,7 +144,7 @@ Regarding the functionality of this part, we use LL to create the logic and prog
 To begin programming, it is necessary to establish both outputs and inputs. The setup for this is shown in the table below.
 ![Inputs and Outputs Table](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Entradas_salidas%20open%20PLC.jpeg?raw=true)
 
-Once the pins are set, programming begins. In the first line, the program involves the movement of a servo. The SET block allows accepting a value as the initial condition (20000), and upon detecting a change in the condition section, in this case, the detection of a sensor0, it switches to another predetermined value (65000). It is at this point that the servo rotates upon receiving the PWM signal.
+Once the pins are set, programming begins. In the first line, the program involves the movement of a servo. The SET block allows accepting a value as the initial condition (20000), and upon detecting a change in the condition section, in this case, the detection of a sensor0, it switches to another predetermined value (65000). It is at this point that the servo rotates upon receiving the PWM signal. The values of the servo motor can range between 12000 and 65000; this is configured according to the needs of each project.
 
 The second line simply represents a signal that activates upon detecting sensor1. This signal serves as communication between Arduinos.
 
@@ -305,7 +305,7 @@ En cuanto a la funcionalidad de esta parte, utilizamos LL para crear la lógica 
 Para comenzar la programación, es necesario establecer tanto las salidas como las entradas. A continuación, se muestra este establecimiento en la tabla de abajo.
 ![Tabla de entradas y salidas](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/Entradas_salidas%20open%20PLC.jpeg?raw=true)
 
-Una vez teniendo pines establecidos, se empieza a programar, en la primera línea el programa consiste en el movimeinto de un servo, el bloque SET permite aceptar un valor como condición inicial (20000) y al detectar un cambio en el apartado de cambio de condición, en este caso la detección de un sensor0, cambia a otro valor establecido (65000), en este cambio es cuando el servo gira al recibir la señal PWM.
+Una vez teniendo pines establecidos, se empieza a programar, en la primera línea el programa consiste en el movimeinto de un servo, el bloque SET permite aceptar un valor como condición inicial (20000) y al detectar un cambio en el apartado de cambio de condición, en este caso la detección de un sensor0, cambia a otro valor establecido (65000), en este cambio es cuando el servo gira al recibir la señal PWM. Los valores del servo motor pueden ser entre 12000 y 65000, esto se configura de acuerdo a las necesidades de cada proyecto.
 
 La segunda línea representa simplemente una señal que se activa al detectar el sensor1, es la señal de comunicación entre arduinos.
 
