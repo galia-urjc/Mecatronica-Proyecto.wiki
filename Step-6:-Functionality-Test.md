@@ -4,7 +4,7 @@
 In this section, there will be the evidence of all of the results in video format.
 
 ### Final CAD
-![Video](gifsegundo.gif)
+![Video](https://github.com/galia-urjc/Mecatronica-Proyecto/blob/main/gifsegundo.gif)
 
 ### Test 1
 
