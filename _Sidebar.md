@@ -36,9 +36,9 @@
 - ### [English](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-3:-Mechanical-Design#step-3-mechanical-design)
 - ### [Español](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-3:-Mechanical-Design#paso-3-dise%C3%B1o-mec%C3%A1nico)
 
-# [Step 4: Blueprints]()
-- ### [English]()
-- ### [Español]()
+# [Step 4: Blueprints](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-4:-Blueprints)
+- ### [English](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-4:-Blueprints#step-4-blueprints)
+- ### [Español](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-4:-Blueprints#paso-4-planos)
 
 # [Step 5: Software Design](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-5:-Software-Design)
 - ### [English](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-5:-Software-Design#english)
