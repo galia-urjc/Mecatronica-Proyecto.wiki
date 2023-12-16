@@ -32,9 +32,9 @@
   - [Paso 3 (Opcional): Ojos del carro (servo en la parte de arriba)](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-2:-Electrical-Design#paso-3-opcional-ojos-del-carro-servo-en-la-parte-de-arriba)
   - [Paso 4 (Opcional): Conexión módulo bluetooth](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-2:-Electrical-Design#paso-4-opcional-conexi%C3%B3n-m%C3%B3dulo-bluetooth)
 
-# [Step 3: Mechanical Design]()
-- ### [English]()
-- ### [Español]()
+# [Step 3: Mechanical Design](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-3:-Mechanical-Design)
+- ### [English](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-3:-Mechanical-Design#step-3-mechanical-design)
+- ### [Español](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-3:-Mechanical-Design#paso-3-dise%C3%B1o-mec%C3%A1nico)
 
 # [Step 4: Blueprints]()
 - ### [English]()
