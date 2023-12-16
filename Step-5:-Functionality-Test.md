@@ -1,11 +1,11 @@
 ### English
-# Functionality Test
+# Step 5: Functionality Test
 ***
 FINAL CAD
 
 ******
 ### Español
-# Test de Funcionalidad
+# Paso 5: Test de Funcionalidad
 ***
 CAD FINAL 
 
