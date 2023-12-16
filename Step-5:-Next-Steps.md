@@ -18,7 +18,8 @@ By adding extra sensors and algorithms you would be able to map a room where the
 ### Object Reconnaissance
 By adding a camera to the robot, you can program an object detector and make the robot follow a specified object or register them on a database.
 
-******
+***
+***
 ### Español
 # Paso 5: Próximos Pasos
 
